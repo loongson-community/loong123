@@ -3,9 +3,9 @@ brand: YMTC
 type: SSD_NVMe 
 status: 1 
 notes: |
-  将会降级到 PCIe Gen 4 上
+  将会降级到 PCIe Gen 4 或 Gen 3 上
   《黑神话：悟空》联名版本
 notes_en: |
-  It will be downgraded to PCIe Gen 4
+  It will be downgraded to PCIe Gen 4 or Gen 3
   A collaboration edition with the game *Black Myth: Wukong*
 link:  
