@@ -1,0 +1,9 @@
+model: LX ULTRA
+arch: 
+brand: LisuanTech
+type: GPU
+status: 3
+notes: 砺算科技对专业级产品提供 LoongArch 驱动支持，但需自行联系获取
+notes_en: Lisuan Tech provides LoongArch driver support for its professional products, but you must contact them directly to obtain it.
+link: 
+link_en: 

@@ -1,0 +1,9 @@
+model: LX 7G100
+arch: 
+brand: LisuanTech
+type: GPU
+status: -1
+notes: 砺算科技不对消费级产品提供 LoongArch 驱动支持
+notes_en: Lisuan Tech does not provide LoongArch driver support for consumer products.
+link: 
+link_en: 
