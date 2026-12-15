@@ -1,0 +1,7 @@
+model: TiPro9000
+brand: YMTC
+type: SSD_NVMe 
+status: 1 
+notes: 将会降级到 PCIe Gen 4 上
+notes_en: It will be downgraded to PCIe Gen 4
+link:  

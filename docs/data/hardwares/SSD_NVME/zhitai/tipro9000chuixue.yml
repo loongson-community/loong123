@@ -1,0 +1,13 @@
+model: TiPro9000 with Chui Xue Edition
+brand: YMTC
+type: SSD_NVMe 
+status: 1 
+notes: |
+  将会降级到 PCIe Gen 4 上
+  仅在中国大陆销售的吹雪联名版
+  注意：“吹雪”在中国大陆归属于华硕 ROG Strix 系列下的 IP 衍生系列
+notes_en: |
+  It will be downgraded to PCIe Gen 4
+  The ChuiXue Edition, available exclusively in mainland China
+  Note: In mainland China, “Chui Xue” is classified as a sub-series under the ASUS ROG Strix series.
+link: 
