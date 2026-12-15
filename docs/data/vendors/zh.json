@@ -63,5 +63,6 @@
     { "text": "慧荣科技(Silicon Motion Technology)", "value": "SMI" },
     { "text": "高通(Qualcomm)", "value": "Qualcomm" },
     { "text": "美满电子(Marvell Technology)", "value": "Marvell" },
-    { "text": "威盛电子(VIA Technology)", "value": "VIA" }
+    { "text": "威盛电子(VIA Technology)", "value": "VIA" },
+    { "text": "砺算科技(Lisuan Tech)", "value": "LisuanTech" }
 ]

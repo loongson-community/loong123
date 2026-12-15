@@ -63,5 +63,6 @@
     { "text": "Silicon Motion Technology", "value": "SMI" },
     { "text": "Qualcomm", "value": "Qualcomm" },
     { "text": "Marvell Technology", "value": "Marvell" },
-    { "text": "VIA Technology", "value": "VIA" }
+    { "text": "VIA Technology", "value": "VIA" },
+    { "text": "Lisuan Tech", "value": "LisuanTech" }
 ]
