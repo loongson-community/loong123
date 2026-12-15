@@ -1,0 +1,9 @@
+model: Radeon RX 9060 XT LP
+arch: RDNA 4.0 (Navi 44)
+brand: AMD
+type: GPU 
+status: 3
+notes: Linux 6.15 开始、Mesa 25.1 开始支持
+notes_en: Supported since Linux 6.15+ and Mesa 25.1+
+link: /hardwares/amdgpu.html#rdna
+link_en: /en/hardwares/amdgpu.html#rdna
