@@ -1,4 +1,4 @@
-import yaml from "js-yaml"
+import { load } from "js-yaml"
 import fs from "fs"
 import { glob } from "glob"
 
@@ -26,7 +26,7 @@ export async function generate_hardwares_database(format_switch) {
     const hardwares = await glob(data_dir + "hardwares/**/*.yml", glob_options)
     hardwares.forEach(files => {
         let yamlFile = fs.readFileSync(files, 'utf-8')
-        let jsonResult = yaml.load(yamlFile)
+        let jsonResult = load(yamlFile)
         hardwares_template.push(jsonResult)
     })
     if (format_switch === 1) {
@@ -41,7 +41,7 @@ export async function generate_translation_database(format_switch) {
     const translation = await glob(data_dir + "translation/**/*.yml", glob_options)
     translation.forEach(files => {
         let yamlFile = fs.readFileSync(files, 'utf-8')
-        let jsonResult = yaml.load(yamlFile)
+        let jsonResult = load(yamlFile)
         translation_template.push(jsonResult)
     })
     if (format_switch === 1) {
@@ -56,7 +56,7 @@ export async function generate_liblol_database(format_switch) {
     const liblol = await glob(data_dir + "liblol/**/*.yml", glob_options)
     liblol.forEach(files => {
         let yamlFile = fs.readFileSync(files, 'utf-8')
-        let jsonResult = yaml.load(yamlFile)
+        let jsonResult = load(yamlFile)
         liblol_template.push(jsonResult)
     })
     if (format_switch === 1) {
